@@ -2,7 +2,7 @@
 
 One video, the whole product: **[LGTM (Looks Good To Meow)](https://looksgoodtomeow.in)** — AI code review + CI/CD security — in about 5 minutes.
 
-**▶ Watch:** [lgtm-grand-tour.mp4](https://youtu.be/-v5tyYLjnK8)
+**▶ Watch:** [LGTM](https://youtu.be/-v5tyYLjnK8)
 
 ## What's covered
 
